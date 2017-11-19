@@ -12,6 +12,7 @@
 * ]botinfo - various bot information.
 * ]invite - invite vanity to your server.
 * ]minfo - fetch member info.
+* ]pixelate - pixelate mentioned user avatar.
 #####  Moderation
 * ]ban - usage: ]ban @user [reason]
 * ]kick - usage: ]kick @user [reason]
